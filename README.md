@@ -8,7 +8,7 @@
 
 - 🌱 **Je me perfectionne en programmation C, bases de données SQL, IA, data et AWS**  
 
-- 💬 **IA, Cloud, Data, DevOps
+- 💬 **IA, Cloud, Data, DevOps**
 
 - ⚡ **Passionné par l’innovation technologique et les projets concrets**  
 
